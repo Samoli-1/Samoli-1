@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm CHITRANSH SHRIVASTAVA</h1>
-<h3 align="center">A Passionate Data Science Leaner from India</h3>
+<h1 align="center">Hi 👋, I'm Samoli</h1>
+<h3 align="center">A Passionate Web Designer from India</h3>
 <img src="https://raw.githubusercontent.com/sanjay-kv/sanjay-kv/main/Assets/illustration.png" min-width="200px" max-width="200px" width="300px" align="right">
 <br>
 
